@@ -298,3 +298,22 @@ document.getElementById("lightbox").addEventListener('click', function(e) {
         closeLightbox();
     }
 });
+
+// --- GO TO TOP BUTTON LOGIC ---
+const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+window.addEventListener("scroll", () => {
+    // Show button after scrolling down 300px
+    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        scrollTopBtn.classList.add("show");
+    } else {
+        scrollTopBtn.classList.remove("show");
+    }
+});
+
+scrollTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
