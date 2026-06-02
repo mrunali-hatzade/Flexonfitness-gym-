@@ -1274,7 +1274,7 @@ ul {
     position: fixed;
     bottom: 120px; /* Above the status widget */
     right: 30px;
-    z-index: 99;
+    z-index: 1001;
     background: var(--accent);
     color: #fff;
     border: none;
